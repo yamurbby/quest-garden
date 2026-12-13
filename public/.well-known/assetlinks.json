@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.garden_quest_yamur.twa",
+        "sha256_cert_fingerprints": ["62:AD:2D:C7:A2:82:F1:73:AA:05:F0:4F:2B:77:DB:27:96:33:D2:DF:8C:CD:44:D9:F4:E4:D5:C2:0B:A2:E4:65"]
+      }
+    }]
